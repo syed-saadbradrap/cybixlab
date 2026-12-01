@@ -53,23 +53,25 @@ function useCanvasScale() {
 export default function App() {
   useCanvasScale();
   return (
-    <div className="page">
+    <>
       <ScrollToTop />
       <Header />
-      <main>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/services/:slug" element={<ServicePage />} />
-          <Route path="/work" element={<Work />} />
-          <Route path="/process" element={<Process />} />
-          <Route path="/blogs" element={<Blogs />} />
-          <Route path="/blogs/:slug" element={<Article />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/privacy" element={<Privacy />} />
-        </Routes>
-      </main>
-      <Footer />
-    </div>
+      <div className="page">
+        <main>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/services/:slug" element={<ServicePage />} />
+            <Route path="/work" element={<Work />} />
+            <Route path="/process" element={<Process />} />
+            <Route path="/blogs" element={<Blogs />} />
+            <Route path="/blogs/:slug" element={<Article />} />
+            <Route path="/contact" element={<Contact />} />
+            <Route path="/privacy" element={<Privacy />} />
+          </Routes>
+        </main>
+        <Footer />
+      </div>
+    </>
   );
 }

@@ -230,6 +230,7 @@ export default function Header() {
   const [mega, setMega] = useState(false);
   const [drawer, setDrawer] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const overlay = pathname === "/";
   const activeSlug = pathname.startsWith("/services/") ? pathname.split("/")[2] : "";
 
@@ -238,6 +239,13 @@ export default function Header() {
     setDrawer(false);
     setSearchOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   useEffect(() => {
     const onKey = (e) => {
@@ -256,45 +264,48 @@ export default function Header() {
   }, [drawer, searchOpen]);
 
   return (
-    <header className={`header${overlay ? " header--overlay" : ""}`}>
-      <Link to="/" className="header__logo" aria-label="Cybix Lab home">
-        <img src={icon.logo} alt="Cybix Lab" />
-      </Link>
-      <nav className="nav" aria-label="Main">
-        {nav.map((item) =>
-          item.mega ? (
-            <button
-              key={item.label}
-              className={`nav__link${pathname.startsWith("/services") ? " is-active" : ""}${mega ? " is-open" : ""}`}
-              onClick={() => setMega((v) => !v)}
-              onMouseEnter={() => setMega(true)}
-              aria-expanded={mega}
-            >
-              {item.label} <img src={icon.chevronUp} alt="" />
-            </button>
-          ) : (
-            <NavLink
-              key={item.label}
-              to={item.to}
-              end={item.to === "/"}
-              className={({ isActive }) => `nav__link${isActive ? " is-active" : ""}`}
-              onMouseEnter={() => setMega(false)}
-            >
-              {item.label}
-            </NavLink>
-          )
-        )}
-      </nav>
-      <div className="header__actions">
-        <button type="button" className="header__search" aria-label="Search" onClick={() => setSearchOpen(true)}>
-          <img src={icon.search} alt="" />
-        </button>
-        <Link to="/contact" className="header__talk">Let's Talk</Link>
-        <button className="header__menu" onClick={() => setDrawer(true)} aria-label="Open menu">
-          <img src={icon.menu} alt="" />
-        </button>
-      </div>
-      {mega && <MegaMenu activeSlug={activeSlug} onClose={() => setMega(false)} />}
+    <>
+      <header className={`header${overlay ? " header--overlay" : ""}${scrolled ? " is-scrolled" : ""}`}>
+        <Link to="/" className="header__logo" aria-label="Cybix Lab home">
+          <img src={icon.logo} alt="Cybix Lab" />
+        </Link>
+        <nav className="nav" aria-label="Main">
+          {nav.map((item) =>
+            item.mega ? (
+              <button
+                key={item.label}
+                className={`nav__link${pathname.startsWith("/services") ? " is-active" : ""}${mega ? " is-open" : ""}`}
+                onClick={() => setMega((v) => !v)}
+                onMouseEnter={() => setMega(true)}
+                aria-expanded={mega}
+              >
+                {item.label} <img src={icon.chevronUp} alt="" />
+              </button>
+            ) : (
+              <NavLink
+                key={item.label}
+                to={item.to}
+                end={item.to === "/"}
+                className={({ isActive }) => `nav__link${isActive ? " is-active" : ""}`}
+                onMouseEnter={() => setMega(false)}
+              >
+                {item.label}
+              </NavLink>
+            )
+          )}
+        </nav>
+        <div className="header__actions">
+          <button type="button" className="header__search" aria-label="Search" onClick={() => setSearchOpen(true)}>
+            <img src={icon.search} alt="" />
+          </button>
+          <Link to="/contact" className="header__talk">Let's Talk</Link>
+          <button className="header__menu" onClick={() => setDrawer(true)} aria-label="Open menu">
+            <img src={icon.menu} alt="" />
+          </button>
+        </div>
+        {mega && <MegaMenu activeSlug={activeSlug} onClose={() => setMega(false)} />}
+      </header>
+      {!overlay && <div className="header-spacer" aria-hidden="true" />}
       <Drawer
         open={drawer}
         onClose={() => setDrawer(false)}
@@ -302,6 +313,6 @@ export default function Header() {
         onOpenSearch={() => setSearchOpen(true)}
       />
       <SearchPopup open={searchOpen} onClose={() => setSearchOpen(false)} />
-    </header>
+    </>
   );
 }
