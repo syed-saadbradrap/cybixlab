@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328" height="328" viewBox="0 0 328 328" fill="none">
+  <defs>
+    <!-- Text outside the stroke so letters are not cut -->
+    <path id="badge-text" d="M164 164 m-148 0 a148 148 0 1 1 296 0 a148 148 0 1 1 -296 0" fill="none"/>
+  </defs>
+  <!-- White ring line (same track as original badge) — visible under/around text, not through glyphs -->
+  <circle cx="164" cy="164" r="138" stroke="#ffffff" stroke-width="1.1" fill="none"/>
+  <text
+    fill="#ffffff"
+    font-family="Inter, 'Albert Sans', Arial, sans-serif"
+    font-size="12.5"
+    font-weight="500"
+    letter-spacing="3.2"
+  >
+    <textPath xlink:href="#badge-text" href="#badge-text" startOffset="0%">YEARS OF EXPERIENCE - YEARS OF EXPERIENCE -</textPath>
+  </text>
+</svg>
