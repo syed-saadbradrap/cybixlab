@@ -344,12 +344,6 @@ export default function Home() {
     <div className="home">
       {/* 1 — Hero */}
       <section className="h-hero">
-        <div className="h-grid" aria-hidden="true">
-          <i style={{ left: 0 }}><b style={{ top: 646 }} /></i>
-          <i style={{ left: 640 }} />
-          <i style={{ left: 1279 }}><b style={{ top: 745 }} /></i>
-          <i style={{ left: 1919 }}><b style={{ top: 146 }} /></i>
-        </div>
         <img className="h-spark" src={img.heroSpark} alt="" />
         <h1 className="sr">Creative Digital Agency</h1>
         <p className="h-title" aria-hidden="true">Creative</p>
