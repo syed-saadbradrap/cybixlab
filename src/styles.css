@@ -1225,7 +1225,7 @@ html[data-page="home"] .header__talk { font-family: var(--f-home); }
 .collab > div { display: flex; flex-direction: column; gap: 28px; }
 
 /* Article / misc */
-.prose { width: 1100px; display: flex; flex-direction: column; gap: 22px; }
+.prose { width: 100%; max-width: 100%; display: flex; flex-direction: column; gap: 22px; }
 .prose p, .prose li { font-size: 20px; line-height: 1.65; color: var(--mute); }
 .prose h2 { font-size: 36px; font-weight: 400; letter-spacing: -0.02em; margin-top: 18px; color: #fff; }
 .prose h3 { font-size: 24px; font-weight: 500; letter-spacing: -0.02em; margin-top: 8px; color: #fff; }
