@@ -348,7 +348,7 @@ export default function Home() {
         <h1 className="sr">Creative Digital Agency</h1>
         <p className="h-title" aria-hidden="true">Creative</p>
         <div className="h-heroline" aria-hidden="true">
-          <span className="h-pill">Digital</span>
+          <span className="h-pill"><span className="grad-text">Digital</span></span>
           <span className="h-agency grad-text">Agency</span>
         </div>
         <p className="h-lead">
