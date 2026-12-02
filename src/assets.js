@@ -17,6 +17,16 @@ export const img = {
   servicesLines: i("75f2a4f91b.png"),
   servicesGlow: i("93a4ffd95e.png"),
   knots: ["2c98239f1d", "4cb017a427", "20850420c9", "bcd20a961c", "a8bf9a334b", "36c00ca56c", "1f80b4330a", "5a6f08cff9"].map((f) => i(`${f}.png`)),
+  serviceCards: [
+    "services/svc-web.jpg",
+    "services/svc-graphic.jpg",
+    "services/svc-brand.jpg",
+    "services/svc-mobile.jpg",
+    "services/svc-video.jpg",
+    "services/svc-illustration.jpg",
+    "services/svc-marketing.jpg",
+    "services/svc-hosting.jpg",
+  ].map(i),
   skillPeople: ["089f2dbf9f.jpg", "ab4ec35a5a.jpg", "5dbfe22832.jpg"].map(i),
   tools: {
     figma: i("2ecb136299.png"),

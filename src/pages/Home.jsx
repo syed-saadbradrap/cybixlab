@@ -169,10 +169,10 @@ const tools = [
 ];
 
 const bars = [
-  ["UI / UX design", "70%", 563, "#c64ff8", "#000"],
-  ["Apps Development", "80%", 643, "#fff", "#000"],
-  ["Web Development", "90%", 723, "#5d5c5c", "#fff"],
-  ["Apps Development", "100%", 804, "#000", "#fff"],
+  ["UI / UX design", 70, "#c64ff8", "#000"],
+  ["Apps Development", 80, "#fff", "#000"],
+  ["Web Development", 90, "#5d5c5c", "#fff"],
+  ["Apps Development", 100, "#000", "#fff"],
 ];
 
 const cases = [
@@ -198,7 +198,7 @@ function ServiceCard({ item, index }) {
   const [cat, title, text, slug] = item;
   return (
     <article className="h-scard">
-      <div className="h-scard__media"><img src={img.knots[index % 8]} alt="" /></div>
+      <div className="h-scard__media"><img src={img.serviceCards[index % 8]} alt="" /></div>
       <div className="h-scard__body">
         <span className="h-scard__cat">{cat}</span>
         <h3>{title}</h3>
@@ -360,7 +360,7 @@ export default function Home() {
         <p className="h-lead">
           At Cybix Lab, we offer a full range of digital services including website design, mobile app development, branding, graphic design, and video editing.
         </p>
-        <Cta>Discover More</Cta>
+        <Cta to="/about">Discover More</Cta>
         <img className="h-ring" src={img.heroRing} alt="" />
         <div className="h-photo"><img src={img.heroPhoto} alt="Cybix Lab team at work" /></div>
         <div className="h-rating">
@@ -427,8 +427,8 @@ export default function Home() {
 
       {/* 5 — Skills */}
       <section className="h-skills">
-        <img className="h-abs" src={img.skillGlowL} alt="" style={{ left: 0, top: -345, width: 1246, height: 1495, pointerEvents: "none" }} />
-        <img className="h-abs" src={img.skillGlowR} alt="" style={{ left: 1207, top: -345, width: 713, height: 1306, pointerEvents: "none" }} />
+        <img className="h-skills__glow h-skills__glow--l" src={img.skillGlowL} alt="" />
+        <img className="h-skills__glow h-skills__glow--r" src={img.skillGlowR} alt="" />
         <div className="h-tools">
           {tools.map((tool, index) => (
             <div className="h-tool" key={index}>
@@ -447,10 +447,20 @@ export default function Home() {
           <HomeLabel>Our skill</HomeLabel>
           <h2 className="h-home"><span>Innovating</span><span className="em">Through Expertise</span></h2>
           <div className="h-bars">
-            {bars.map(([name, pct, width, bg, color], index) => (
-              <div className="h-bar" key={index} style={{ top: index * 101, width, background: bg, color }}>
+            {bars.map(([name, pct, bg, color], index) => (
+              <div
+                className="h-bar"
+                key={index}
+                style={{
+                  top: index * 101,
+                  width: `${Math.round(563 + (pct - 70) * (241 / 30))}px`,
+                  ["--bar-pct"]: `${pct}%`,
+                  background: bg,
+                  color,
+                }}
+              >
                 <span>{name}</span>
-                <b>{pct}</b>
+                <b>{pct}%</b>
               </div>
             ))}
           </div>

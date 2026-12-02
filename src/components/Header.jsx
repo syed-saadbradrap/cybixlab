@@ -231,6 +231,9 @@ export default function Header() {
   const [drawer, setDrawer] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [isDesktop, setIsDesktop] = useState(
+    () => typeof window !== "undefined" && window.matchMedia("(min-width: 1024px)").matches,
+  );
   const overlay = pathname === "/";
   const activeSlug = pathname.startsWith("/services/") ? pathname.split("/")[2] : "";
 
@@ -239,6 +242,17 @@ export default function Header() {
     setDrawer(false);
     setSearchOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(min-width: 1024px)");
+    const sync = () => {
+      setIsDesktop(mq.matches);
+      if (mq.matches) setDrawer(false);
+    };
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);
@@ -299,9 +313,11 @@ export default function Header() {
             <img src={icon.search} alt="" />
           </button>
           <Link to="/contact" className="header__talk">Let's Talk</Link>
-          <button className="header__menu" onClick={() => setDrawer(true)} aria-label="Open menu">
-            <img src={icon.menu} alt="" />
-          </button>
+          {!isDesktop && (
+            <button type="button" className="header__menu" onClick={() => setDrawer(true)} aria-label="Open menu">
+              <img src={icon.menu} alt="" />
+            </button>
+          )}
         </div>
         {mega && <MegaMenu activeSlug={activeSlug} onClose={() => setMega(false)} />}
       </header>

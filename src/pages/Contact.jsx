@@ -93,12 +93,12 @@ export default function Contact() {
           <div className="form__row">
             <label className="field">
               <span>Estimated budget</span>
-              <select defaultValue="">
-                <option value="" disabled>Let’s discuss</option>
-                <option>Under $5k</option>
-                <option>$5k – $15k</option>
-                <option>$15k – $40k</option>
-                <option>$40k+</option>
+              <select defaultValue="lets-discuss" name="budget">
+                <option value="lets-discuss">Let’s discuss</option>
+                <option value="under-5k">Under $5k</option>
+                <option value="5k-15k">$5k – $15k</option>
+                <option value="15k-40k">$15k – $40k</option>
+                <option value="40k-plus">$40k+</option>
               </select>
             </label>
             <label className="field">
@@ -119,7 +119,7 @@ export default function Contact() {
           <Field label="Website or reference links" placeholder="Share any relevant links (optional)" />
           <label className="consent">
             <input type="checkbox" required />
-            <span>I’ve read the <Link to="/privacy" style={{ color: "#fff" }}>Privacy Policy</Link> and agree to be contacted about my inquiry. *</span>
+            <span>I’ve read the <Link to="/privacy" style={{ color: "#fff" }}>Privacy Policy</Link> and <Link to="/terms" style={{ color: "#fff" }}>Terms & Conditions</Link> and agree to be contacted about my inquiry. *</span>
           </label>
           <button type="submit" className="cta" style={{ alignSelf: "flex-start" }}>
             <span className="cta__pill">Submit</span>
