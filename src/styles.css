@@ -436,8 +436,8 @@ html[data-page="home"] .header__talk { font-family: var(--f-home); }
 .footer__cta { display: flex; align-items: center; justify-content: space-between; padding: 54px 0 80px; }
 .footer__cta h2 { font-size: 130px; font-weight: 400; line-height: 1.08; letter-spacing: -0.05em; }
 .footer__go {
-  width: 147px;
-  height: 147px;
+  width: 110px;
+  height: 110px;
   border-radius: 50%;
   display: block;
   overflow: hidden;
@@ -1069,7 +1069,12 @@ html[data-page="home"] .header__talk { font-family: var(--f-home); }
   background-repeat: no-repeat;
 }
 .h-testi__mark { position: absolute; left: 91px; top: 160px; width: 608px; height: 677px; border-radius: 50px; border: 1.25px solid var(--line-20); display: grid; place-items: center; }
-.h-testi__mark img { width: 134px; height: 121px; }
+.h-testi__mark img {
+  width: 134px;
+  height: 121px;
+  /* Lime quote → theme purple/magenta (match “about us.”) */
+  filter: hue-rotate(220deg) saturate(1.55) brightness(1.08);
+}
 .h-testi__copy { position: absolute; left: 788px; top: 159px; width: 952px; }
 .h-testi__copy blockquote {
   margin: 50px 0 0; padding-bottom: 29px; border-bottom: 1.25px solid var(--line-20);
