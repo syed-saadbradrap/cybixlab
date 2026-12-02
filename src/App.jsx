@@ -11,6 +11,7 @@ import Blogs from "./pages/Blogs";
 import Article from "./pages/Article";
 import Contact from "./pages/Contact";
 import Privacy from "./pages/Privacy";
+import Terms from "./pages/Terms";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -24,7 +25,8 @@ function ScrollToTop() {
       "/process": "Process — Cybix Lab",
       "/blogs": "From the Studio — Cybix Lab",
       "/contact": "Let's Talk — Cybix Lab",
-      "/privacy": "Privacy — Cybix Lab",
+      "/privacy": "Privacy Policy — Cybix Lab",
+      "/terms": "Terms & Condition — Cybix Lab",
     };
     document.title = titles[pathname] || (pathname.startsWith("/services") ? "Services — Cybix Lab" : "Cybix Lab");
   }, [pathname]);
@@ -68,6 +70,7 @@ export default function App() {
             <Route path="/blogs/:slug" element={<Article />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/privacy" element={<Privacy />} />
+            <Route path="/terms" element={<Terms />} />
           </Routes>
         </main>
         <Footer />
