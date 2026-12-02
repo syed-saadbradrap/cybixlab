@@ -888,7 +888,7 @@ html[data-page="home"] .header__talk { font-family: var(--f-home); }
   overflow: hidden;
   z-index: 0;
 }
-/* Soft cyan/blue wash on the left edge */
+/* Soft purple wash on the left edge (no teal/green cast) */
 .h-why::before {
   content: "";
   position: absolute;
@@ -901,9 +901,9 @@ html[data-page="home"] .header__talk { font-family: var(--f-home); }
   z-index: 0;
   background: radial-gradient(
     circle at 55% 45%,
-    rgba(14, 232, 252, 0.16) 0%,
-    rgba(36, 69, 251, 0.08) 40%,
-    rgba(14, 232, 252, 0) 70%
+    rgba(198, 79, 248, 0.18) 0%,
+    rgba(136, 32, 252, 0.1) 40%,
+    rgba(198, 79, 248, 0) 70%
   );
   filter: blur(90px);
 }
