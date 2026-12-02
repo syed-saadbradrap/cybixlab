@@ -1213,7 +1213,7 @@ html[data-page="home"] .header__talk { font-family: var(--f-home); }
 .choices > p { margin-top: 18px; font-size: 17px; color: var(--mute); }
 .choices__list { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 12px; max-width: 880px; }
 .choices__list button { height: 54px; padding: 0 22px; border-radius: 60px; background: #000; border: 1px solid var(--line-15); font-size: 18px; display: inline-flex; align-items: center; gap: 12px; transition: background 0.2s, border-color 0.2s; }
-.choices__list button.is-on { background: var(--purple); border-color: var(--purple); color: #000; }
+.choices__list button.is-on { background: var(--purple); border-color: var(--purple); color: #fff; }
 .choices__list button img { width: 18px; height: 18px; }
 .consent { display: flex; gap: 14px; align-items: center; font-size: 17px; line-height: 1.55; color: var(--mute); cursor: pointer; }
 .consent input { appearance: none; width: 24px; height: 24px; margin: 0; border: 1px solid var(--mute); border-radius: 5px; flex: none; display: grid; place-items: center; cursor: pointer; }
