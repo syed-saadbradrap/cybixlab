@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import WhatsAppFloat from "./components/WhatsAppFloat";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import ServicePage from "./pages/Service";
@@ -75,6 +76,7 @@ export default function App() {
         </main>
         <Footer />
       </div>
+      <WhatsAppFloat />
     </>
   );
 }
