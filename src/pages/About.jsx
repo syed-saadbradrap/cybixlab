@@ -54,7 +54,7 @@ export default function About() {
       <section className="about-who">
         <div className="about-who__card">
           <h3>Where creative thinking meets digital possibility.</h3>
-          <img src={img.sculpture} alt="" />
+          <img src={img.sculpture} alt="Creative digital design work at Cybix Lab" />
           <small>CYBIX LAB  /  CREATIVE DIGITAL AGENCY</small>
         </div>
         <div className="about-who__copy">

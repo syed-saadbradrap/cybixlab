@@ -517,9 +517,9 @@ html[data-page="home"] .header__talk { font-family: var(--f-home); }
   top: 222px;
   width: 69px;
   height: 76px;
-  /* Black PNG bg blends out; green spark shifts to theme pink (#ec2bfd) */
+  object-fit: contain;
+  /* Black PNG bg blends out; purple asset — no color filter */
   mix-blend-mode: screen;
-  filter: hue-rotate(225deg) saturate(1.5) brightness(1.08);
 }
 .h-pill { position: absolute; left: 131px; top: 474px; width: 287px; height: 120px; border-radius: 110px; background: rgba(255, 255, 255, 0.1); box-shadow: inset 0 0 0 5px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.06); backdrop-filter: blur(29px); display: grid; place-items: center; font-family: var(--f-home); font-size: 61.083px; line-height: 120px; letter-spacing: -1.22px; text-transform: uppercase; font-weight: 400; }
 .h-pill .grad-text { font: inherit; letter-spacing: inherit; text-transform: inherit; line-height: inherit; }
@@ -1072,8 +1072,9 @@ html[data-page="home"] .header__talk { font-family: var(--f-home); }
 .h-testi__mark img {
   width: 134px;
   height: 121px;
-  /* Lime quote → theme purple/magenta (match “about us.”) */
-  filter: hue-rotate(220deg) saturate(1.55) brightness(1.08);
+  object-fit: contain;
+  /* Purple quote asset — no color filter */
+  mix-blend-mode: screen;
 }
 .h-testi__copy { position: absolute; left: 788px; top: 159px; width: 952px; }
 .h-testi__copy blockquote {
