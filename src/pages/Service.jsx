@@ -67,10 +67,6 @@ export default function ServicePage() {
               <Cta>Let's Build Your Brand</Cta>
             </div>
           </div>
-          <div className="shero__visual">
-            <img src={img.brandKnot} alt="" />
-            <p>{service.caption}</p>
-          </div>
         </div>
       </section>
       <Marquee />

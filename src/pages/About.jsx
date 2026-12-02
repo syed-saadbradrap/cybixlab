@@ -99,18 +99,12 @@ export default function About() {
             <p className="desc">
               We partner with founders, product teams and marketing leaders who want a thoughtful partner, not just a vendor. We stay close to the work, keep feedback loops short and help teams move from strategy to launch with confidence.
             </p>
-            <ul className="benefits">
-              {[0, 1, 2].map((n) => <li key={n}><b>{"{•}"}</b>About us</li>)}
-            </ul>
             <div style={{ paddingTop: 10 }}><Cta to="/contact">Start a conversation</Cta></div>
           </div>
           <div className="partner__visual">
             <div className="partner__img">
               <div>Close collaboration from day one. <i>↗</i></div>
               <img src={img.partnership} alt="" />
-            </div>
-            <div className="tags">
-              {["Clarity", "Dialogue", "Alignment", "Partnership"].map((t) => <span key={t}>{t}</span>)}
             </div>
           </div>
         </div>
@@ -137,7 +131,7 @@ export default function About() {
         </div>
         <div className="caps__list">
           {capabilities.map(([name, summary, slug]) => (
-            <Link key={name} to={`/services/${slug}`} className={slug === "brand-design" ? "is-hl" : undefined}>
+            <Link key={name} to={`/services/${slug}`}>
               <div>
                 <strong>{name}</strong>
                 <span>{summary}</span>

@@ -102,7 +102,7 @@ export const icon = {
   social: {
     facebook: ic("s-facebook"),
     instagram: ic("s-instagram"),
-    email: ic("s-email"),
+    whatsapp: ic("s-whatsapp"),
     linkedin: ic("s-linkedin"),
   },
   line: {

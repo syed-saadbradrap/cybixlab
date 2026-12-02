@@ -94,10 +94,10 @@ export function ProcessCard({ step, title, text, large, black }) {
       <div className="pcard__head">
         <span className="pcard__step">Step 0{step}<i>✦</i></span>
         {!large && (
-          <span className="pcard__explore">
+          <Link to="/services/brand-design" className="pcard__explore">
             Explore
             <span><img src={icon.chevronDown} alt="" style={{ transform: "rotate(-90deg)" }} /></span>
-          </span>
+          </Link>
         )}
       </div>
       <h3>{title}</h3>

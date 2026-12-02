@@ -20,10 +20,10 @@ const solutions = [
 ];
 
 const socials = [
-  ["Facebook", icon.social.facebook, "https://facebook.com"],
-  ["Instagram", icon.social.instagram, "https://instagram.com"],
-  ["Email", icon.social.email, `mailto:${contact.email}`],
-  ["LinkedIn", icon.social.linkedin, "https://linkedin.com"],
+  ["Facebook", icon.social.facebook, "https://www.facebook.com/profile.php?id=61578223235776"],
+  ["Instagram", icon.social.instagram, "https://www.instagram.com/cybixlab?cnvx=cXg0c2xlYnMwa2cw"],
+  ["WhatsApp", icon.social.whatsapp, `https://wa.me/1${contact.whatsapp.replace(/\D/g, "")}`],
+  ["LinkedIn", icon.social.linkedin, "https://www.linkedin.com/in/cybix-lab-89392042b/"],
 ];
 
 export default function Footer() {

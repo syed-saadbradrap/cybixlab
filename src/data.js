@@ -1,6 +1,7 @@
 export const contact = {
   email: "Hello@cybixlab.com",
-  phone: "+1 512-704-5426",
+  phone: "+1 512-333-4612",
+  whatsapp: "512-704-5426",
   address: ["5900 Balcones Drive STE 100,", "Austin, TX"],
 };
 

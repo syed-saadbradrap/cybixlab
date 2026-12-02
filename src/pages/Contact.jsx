@@ -122,8 +122,7 @@ export default function Contact() {
             <span>I’ve read the <Link to="/privacy" style={{ color: "#fff" }}>Privacy Policy</Link> and agree to be contacted about my inquiry. *</span>
           </label>
           <button type="submit" className="cta" style={{ alignSelf: "flex-start" }}>
-            <span className="cta__pill">Discover More</span>
-            <span className="cta__circle"><img src={icon.arrow} alt="" /></span>
+            <span className="cta__pill">Submit</span>
           </button>
           {sent && <p className="form__ok">Thanks — your message is in. We’ll reply within two working days.</p>}
         </form>
