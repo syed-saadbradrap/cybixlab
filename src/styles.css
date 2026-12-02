@@ -464,7 +464,7 @@ html[data-page="home"] .header__talk { font-family: var(--f-home); }
 .footer__links a { display: block; padding: 6px 0; font-size: 20px; line-height: 25px; color: var(--soft); transition: color 0.2s; }
 .footer__links a:hover { color: var(--purple); }
 .footer__news { width: 548px; border-left: 1px solid var(--line); padding: 0 0 0 40px; display: flex; flex-direction: column; gap: 28px; }
-.footer__news > span { font-size: 16px; line-height: 19px; letter-spacing: 0.12em; color: var(--cyan); }
+.footer__news > span { font-size: 16px; line-height: 19px; letter-spacing: 0.12em; color: var(--purple); }
 .footer__news h3 { font-size: 30px; line-height: 1.22; }
 .footer__form { margin-top: 8px; height: 80px; border-radius: 40px; background: #18181b; border: 1px solid var(--line); display: flex; align-items: center; padding: 0 8px 0 26px; }
 .footer__form input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font-size: 18px; color: #fff; }
