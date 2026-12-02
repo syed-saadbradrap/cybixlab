@@ -139,20 +139,20 @@ function CasesBlock() {
 }
 
 const features = [
-  ["Email Marketing", ["Online Branding", "App Promotion"]],
-  ["Content Marketing", ["App Promotion", "Online Branding"]],
-  ["Analytics & Strategy", ["App Promotion", "App Promotion"]],
+  ["Clean & Modern Design", ["Any Industry", "Professional Look"]],
+  ["Truly Multi-Purpose", ["Business", "E-commerce"]],
+  ["Fully Compatible", ["Latest Standards", "Brand Ready"]],
   ["Creative Design", ["Product Branding", "Event Promotion"]],
 ];
 
 const offering = [
-  ["Digital Experience", "Web Design & Development", "Responsive websites, bespoke UI/UX, eCommerce and high-converting landing pages.", "web-design"],
-  ["Creative Studio", "Graphic Design", "Campaign-ready creative and purposeful graphics that make every brand touchpoint count.", "graphic-design"],
-  ["Identity & Strategy", "Brand Design", "Thoughtful identities, standout logos and cohesive systems people remember.", "brand-design"],
-  ["Digital Products", "Mobile App Development", "Seamless, human-centered mobile experiences for iOS, Android and beyond.", "mobile-apps"],
-  ["Content & Storytelling", "Video Editing", "Bold edits, compelling motion and social-first video that holds attention.", "video-editing"],
-  ["Art & Motion", "Illustration & Animation", "Original illustration and expressive animation to bring fresh ideas to life.", "illustration-animation"],
-  ["Growth & Performance", "Digital Marketing", "Data-led SEO, paid campaigns and social strategies that drive real growth.", "digital-marketing"],
+  ["Digital Experience", "Web Design & Development", "Clean, responsive websites built to perform—from landing pages to full-scale dynamic sites.", "web-design"],
+  ["Creative Studio", "Graphic Design", "Logos, marketing materials and social creatives crafted to be visually appealing and purpose-driven.", "graphic-design"],
+  ["Identity & Strategy", "Brand Design", "Complete visual language that captures your brand’s voice, values and vision.", "brand-design"],
+  ["Digital Products", "Mobile App Development", "User-friendly mobile applications tailored to your business goals across iOS, Android and cross-platform.", "mobile-apps"],
+  ["Content & Storytelling", "Video Editing", "Professional editing for brand promos, event highlights, reels and corporate presentations.", "video-editing"],
+  ["Art & Motion", "Illustration & Animation", "Custom illustrations and motion graphics that communicate, engage and inspire.", "illustration-animation"],
+  ["Growth & Performance", "Digital Marketing", "SEO, PPC, social and content strategies designed to attract, engage and convert.", "digital-marketing"],
   ["Online Infrastructure", "Domain & Hosting", "Reliable domains, secure hosting and the technical foundation your site needs.", "web-design"],
 ];
 
@@ -358,7 +358,7 @@ export default function Home() {
           <span className="h-agency grad-text">Agency</span>
         </div>
         <p className="h-lead">
-          It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.
+          At Cybix Lab, we offer a full range of digital services including website design, mobile app development, branding, graphic design, and video editing.
         </p>
         <Cta>Discover More</Cta>
         <img className="h-ring" src={img.heroRing} alt="" />
@@ -396,11 +396,11 @@ export default function Home() {
             <span className="em">Better Tomorrow</span>
           </h2>
           <p className="p-home">
-            It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using
+            At Cybix Lab, we blend creativity, technology, and strategy to deliver tailored digital solutions. From website and mobile app development to logo design and video editing, we prioritize clean code, impactful visuals, and user-first experiences.
           </p>
           <div className="h-quote">
             <p className="h-quote__inner">
-              We combine cutting-edge AI with simple design to help businesses of all sizes The result? Smarter conversations happier customers opportunities for growth.
+              Trusted for quality, affordability, and fast turnaround, Cybix Lab turns ideas into scalable, stunning results—on time and on budget.
             </p>
             <span className="h-quote__bar" />
           </div>
@@ -506,8 +506,8 @@ export default function Home() {
         </div>
         <div className="h-awards__copy">
           <HomeLabel>Award Wining Company</HomeLabel>
-          <h2 className="h-home"><span>Innovation for business</span><span className="em">Growth with Edigital</span></h2>
-          <p className="p-home">We understand that every business is unique. That's why we offer customized solutions to meet your specific needs.</p>
+          <h2 className="h-home"><span>Innovation for business</span><span className="em">Growth with Cybix Lab</span></h2>
+          <p className="p-home">Our goal is to deliver clean, modern, and user-friendly solutions that help businesses grow and stand out online.</p>
           <p className="h-awards__num">25+</p>
           <p className="h-awards__note">Years In Providing Digital Service</p>
         </div>

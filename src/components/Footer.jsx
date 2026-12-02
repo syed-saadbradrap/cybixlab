@@ -75,7 +75,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer__legal">
-        <p>© 2026 Cybix Lab. 5900 Balcones Drive STE 100, Austin, TX</p>
+        <p>© 2026 Cybix Lab. 5900 Balcones Drive STE 100, Austin, TX 78731</p>
         <nav>
           <Link to="/terms">Terms &amp; Condition</Link>
           <Link to="/privacy">Privacy Policy</Link>

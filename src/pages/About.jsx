@@ -37,7 +37,7 @@ export default function About() {
           <div className="phero__aside">
             <Label>WHO WE ARE</Label>
             <p className="desc">
-              A creative digital agency bringing simple design and thoughtful technology together. We turn ideas into brands, websites and digital experiences.
+              Cybix Lab is a forward-thinking digital agency committed to delivering high-quality design and development solutions for businesses of all sizes.
             </p>
           </div>
         </div>
@@ -61,11 +61,11 @@ export default function About() {
           <Label>WHO WE ARE</Label>
           <Heading lines={["Redefining The World For", "A Better Tomorrow"]} />
           <p className="desc">
-            Cybix Lab brings creative and technical thinking into the same conversation. From a brand’s first impression to the way people experience its digital products, we connect the details into one clear direction.
+            We specialize in website design, mobile application development, branding, and creative content, helping businesses establish a strong and memorable online presence. Our approach blends modern aesthetics with functionality, ensuring every project is user-friendly, visually striking, and strategically aligned with our client’s goals.
           </p>
           <div className="belief">
-            <p>We combine cutting-edge AI with simple design to help businesses of all sizes.</p>
-            <small>Smarter conversations. Happier customers. Opportunities for growth.</small>
+            <p>With a focus on innovation, detail, and performance, Cybix Lab turns ideas into powerful digital experiences that grow with your business.</p>
+            <small>Quality. Affordability. Fast turnaround.</small>
           </div>
         </div>
       </section>
@@ -97,7 +97,7 @@ export default function About() {
         <div className="partner">
           <div className="partner__copy">
             <p className="desc">
-              We partner with founders, product teams and marketing leaders who want a thoughtful partner, not just a vendor. We stay close to the work, keep feedback loops short and help teams move from strategy to launch with confidence.
+              At Cybix Lab, we blend creativity, technology, and strategy to deliver tailored digital solutions. Trusted for quality, affordability, and fast turnaround, we turn ideas into scalable, stunning results—on time and on budget.
             </p>
             <div style={{ paddingTop: 10 }}><Cta to="/contact">Start a conversation</Cta></div>
           </div>
@@ -125,7 +125,7 @@ export default function About() {
           <Label>WHO WE ARE</Label>
           <Heading lines={["Creative thinking.", "Connected solutions."]} />
           <p className="desc">
-            A brand is more than a logo. A digital experience is more than a screen. Our services bring the visual and the functional together, from the first idea to the final detail.
+            We offer a full range of digital services including website design, mobile app development, branding, graphic design, and video editing—clean, modern, and user-friendly solutions that help businesses grow and stand out online.
           </p>
           <div style={{ paddingTop: 12 }}><Cta to="/services/brand-design">Let's Talk</Cta></div>
         </div>
